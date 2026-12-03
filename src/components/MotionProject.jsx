@@ -110,7 +110,8 @@ export default function MotionProject({ project, onClose, onPlay }) {
         <button className="motion-close" aria-label="关闭" onClick={onClose}><X size={20} /></button>
       </header>
 
-      <div className="motion-body">
+      <div className={'motion-body' + (project.creditNote ? ' has-credit' : '')}>
+        {project.creditNote && <aside className="motion-credits" aria-label="项目分工"><strong>{project.role}</strong><p>{project.creditNote}</p></aside>}
         {hasControls && (
           <div className="motion-controls">
             {project.posters && (
@@ -220,7 +221,7 @@ export default function MotionProject({ project, onClose, onPlay }) {
                     onClick={() => selectChoice(index)}
                   >
                     <img src={item.thumbnail || item.poster} alt="" width="48" height="48" loading="lazy" decoding="async" />
-                    <span>{item.label}{!showingPoster && <small>{durationText(item.duration)}</small>}</span>
+                    <span>{item.label}{!showingPoster && item.credit && <small className="motion-item-credit">{item.credit}</small>}{!showingPoster && <small>{durationText(item.duration)}</small>}</span>
                   </button>
                 ))}
               </div>

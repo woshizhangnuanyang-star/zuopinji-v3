@@ -8,6 +8,7 @@ export const about = {
     school: '南京艺术学院',
     major: '产品设计（交互设计方向）',
     degree: '本科',
+    status: '已保研',
     date: '2023.09 至 2027.06',
     campusRole: '英语协会副社长',
     grades: [
@@ -15,7 +16,7 @@ export const about = {
       { label: '专业主课', score: '4.15', rank: '1 / 92' },
     ],
     projects: [
-      { name: '吉利声音可视化展陈项目', role: '动效设计' },
+      { name: '吉利声音可视化展陈项目', role: '动效逻辑设计' },
       { name: 'OPPO 小布记忆、小布助手等', role: '用户体验' },
     ],
   },
@@ -62,6 +63,13 @@ export const about = {
     },
   ],
   honors: [
+    {
+      label: '校内荣誉',
+      entries: [
+        ['学业奖励', '一等奖学金、陈之佛奖学金'],
+        ['综合荣誉', '三好学生'],
+      ],
+    },
     {
       year: '2026',
       entries: [

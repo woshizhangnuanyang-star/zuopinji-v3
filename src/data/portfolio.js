@@ -57,10 +57,10 @@ export const projects = [
     position: [-12.5 + i * 4.3, 0, -3.5], rotation: 0, model: 'gable-house', scale: 1.03,
     ...(suppliedProjects[i] ? { ...suppliedProjects[i], sample: false, caseStudy: caseStudies[suppliedProjects[i].slug] } : {}),
   })),
-  ...[...motionStudies, {...mediaAdditions.tdPosters, tag:'动态海报 / 横竖双版 / 小组项目', description:'以古代车舆与移动方式为主题的小组课程项目，包含《行之所至》《器构舆轮》两组 TouchDesigner 动态海报，以及四张配套平面海报。'}].map((study,i)=>({
+  ...[...motionStudies, {...mediaAdditions.tdPosters, tag:'动态海报 / 横竖双版', description:'以古代车舆与移动方式为主题的动态海报设计，包含《行之所至》《器构舆轮》两组 TouchDesigner 动态海报，以及四张配套平面海报。'}].map((study,i)=>({
     id: study.id, number: String(i+1).padStart(2,'0'), title: study.title, district: 'motion', type: study.software, tag: study.tag||(study.clips.length>1?'4 段情绪主题 / 动效系列':'三维与动态视觉'), sample: false,
     description: study.description||(study.clips.length>1?'使用 Blender 制作的开合动画系列，包含开心、安慰、解压、平静四段作品。':`${study.software} 动效作品：${study.title}。`),
-    media: study.clips, posters:study.posters, position: [-10.5+i*3.5,0,5], rotation: 0, model: 'atelier', scale: .92,
+    media: study.clips, posters:study.posters, role:study.role, creditNote:study.creditNote, position: [-10.5+i*3.5,0,5], rotation: 0, model: 'atelier', scale: .92,
   })),
   ...webProjects.map((entry, i) => ({
     id: `web-${i + 1}`, number: `0${i + 1}`, title: entry.title, district: 'web', type: '实习期间落地项目', tag: entry.tag, sample: false, caseStudy: caseStudies[entry.slug],

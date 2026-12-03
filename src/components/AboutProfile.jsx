@@ -59,6 +59,7 @@ export default function AboutProfile({ headingRef }) {
               <div><dt>在读院校</dt><dd>{education.school}</dd></div>
               <div><dt>专业</dt><dd>{education.major}</dd></div>
               <div><dt>学历</dt><dd>{education.degree}</dd></div>
+              <div><dt>升学状态</dt><dd>{education.status}</dd></div>
             </dl>
           </section>
 
@@ -89,7 +90,7 @@ export default function AboutProfile({ headingRef }) {
               <div><h3>{education.school}</h3><p>{education.degree} · {education.major}</p></div>
               <p className="profile-date">{education.date}</p>
             </div>
-            <p className="profile-campus-role">{education.campusRole}</p>
+            <p className="profile-campus-role"><strong>{education.status}</strong> · {education.campusRole}</p>
 
             <dl className="profile-grades">
               {education.grades.map(({ label, score, scale, rank }) => (
@@ -125,9 +126,9 @@ export default function AboutProfile({ headingRef }) {
 
           <section className="profile-honors" aria-labelledby="about-awards">
             <SectionHeading id="about-awards" number="03">获得荣誉</SectionHeading>
-            {about.honors.map(({ year, entries }) => (
-              <div className="profile-award-year" key={year}>
-                <h3>{year} 年</h3>
+            {about.honors.map(({ year, label, entries }) => (
+              <div className="profile-award-year" key={label || year}>
+                <h3>{label || year + ' 年'}</h3>
                 <ul>
                   {entries.map(([title, result, kind]) => (
                     <li key={title}>

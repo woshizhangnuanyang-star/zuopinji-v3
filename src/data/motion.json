@@ -129,5 +129,130 @@
         "duration": 23.71
       }
     ]
+  },
+  {
+    "id": "motion-geely-sound",
+    "title": "吉利声音可视化展陈项目",
+    "software": "TouchDesigner",
+    "tag": "声音可视化 / 展陈动效 / 动效逻辑设计",
+    "role": "本人负责：动效逻辑设计",
+    "creditNote": "第二版为本人设计；第一版为他人制作的最终版本。",
+    "description": "吉利声音可视化展陈项目，收录第二版设计与第一版最终作品，共六段影像。本人主要负责动效逻辑部分的设计，第二版为本人设计；第一版为他人制作的最终版本。",
+    "clips": [
+      {
+        "id": "v2-mountains",
+        "label": "高山流水 · 第二版",
+        "version": "第二版",
+        "credit": "本人设计 · 动效逻辑",
+        "src": "/media/geely-sound/v2-mountains-hd-be4d65095e.mp4",
+        "width": 1284,
+        "height": 722,
+        "bytes": 2744428,
+        "small": {
+          "src": "/media/geely-sound/v2-mountains-stream-be4d65095e.mp4",
+          "width": 1280,
+          "height": 718,
+          "bytes": 1886810
+        },
+        "poster": "/media/geely-sound/v2-mountains-poster-be4d65095e.webp",
+        "thumbnail": "/media/geely-sound/v2-mountains-thumb-be4d65095e.webp",
+        "duration": 43.01
+      },
+      {
+        "id": "v2-metal-stone",
+        "label": "金石和鸣 · 第二版",
+        "version": "第二版",
+        "credit": "本人设计 · 动效逻辑",
+        "src": "/media/geely-sound/v2-metal-stone-hd-e60f3b38a1.mp4",
+        "width": 1286,
+        "height": 722,
+        "bytes": 624229,
+        "small": {
+          "src": "/media/geely-sound/v2-metal-stone-stream-e60f3b38a1.mp4",
+          "width": 1280,
+          "height": 718,
+          "bytes": 442646
+        },
+        "poster": "/media/geely-sound/v2-metal-stone-poster-e60f3b38a1.webp",
+        "thumbnail": "/media/geely-sound/v2-metal-stone-thumb-e60f3b38a1.webp",
+        "duration": 16.13
+      },
+      {
+        "id": "v2-rain",
+        "label": "听雨 · 第二版",
+        "version": "第二版",
+        "credit": "本人设计 · 动效逻辑",
+        "src": "/media/geely-sound/v2-rain-hd-489f5d3231.mp4",
+        "width": 1286,
+        "height": 718,
+        "bytes": 5650504,
+        "small": {
+          "src": "/media/geely-sound/v2-rain-stream-489f5d3231.mp4",
+          "width": 1280,
+          "height": 714,
+          "bytes": 3588019
+        },
+        "poster": "/media/geely-sound/v2-rain-poster-489f5d3231.webp",
+        "thumbnail": "/media/geely-sound/v2-rain-thumb-489f5d3231.webp",
+        "duration": 25.86
+      },
+      {
+        "id": "v1-guqin",
+        "label": "古琴 · 第一版",
+        "version": "第一版",
+        "credit": "最终版本 · 他人制作",
+        "src": "/media/geely-sound/v1-guqin-hd-12070fd29c.mp4",
+        "width": 1616,
+        "height": 894,
+        "bytes": 6802478,
+        "small": {
+          "src": "/media/geely-sound/v1-guqin-stream-12070fd29c.mp4",
+          "width": 1280,
+          "height": 708,
+          "bytes": 3499691
+        },
+        "poster": "/media/geely-sound/v1-guqin-poster-12070fd29c.webp",
+        "thumbnail": "/media/geely-sound/v1-guqin-thumb-12070fd29c.webp",
+        "duration": 9.9
+      },
+      {
+        "id": "v1-bells",
+        "label": "编钟 · 第一版",
+        "version": "第一版",
+        "credit": "最终版本 · 他人制作",
+        "src": "/media/geely-sound/v1-bells-hd-3220bf164e.mp4",
+        "width": 1616,
+        "height": 894,
+        "bytes": 4448702,
+        "small": {
+          "src": "/media/geely-sound/v1-bells-stream-3220bf164e.mp4",
+          "width": 1280,
+          "height": 708,
+          "bytes": 1763798
+        },
+        "poster": "/media/geely-sound/v1-bells-poster-3220bf164e.webp",
+        "thumbnail": "/media/geely-sound/v1-bells-thumb-3220bf164e.webp",
+        "duration": 9.9
+      },
+      {
+        "id": "v1-rain",
+        "label": "听雨 · 第一版",
+        "version": "第一版",
+        "credit": "最终版本 · 他人制作",
+        "src": "/media/geely-sound/v1-rain-hd-0d40298cd6.mp4",
+        "width": 1280,
+        "height": 704,
+        "bytes": 2105484,
+        "small": {
+          "src": "/media/geely-sound/v1-rain-stream-0d40298cd6.mp4",
+          "width": 1280,
+          "height": 704,
+          "bytes": 1397627
+        },
+        "poster": "/media/geely-sound/v1-rain-poster-0d40298cd6.webp",
+        "thumbnail": "/media/geely-sound/v1-rain-thumb-0d40298cd6.webp",
+        "duration": 9.96
+      }
+    ]
   }
 ]

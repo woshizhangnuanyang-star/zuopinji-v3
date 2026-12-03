@@ -393,3 +393,8 @@
   .profile-grades strong { font-size: 21px; }
   .profile-skill-groups > div { padding: 8px; }
 }
+
+@media (max-width: 360px) {
+  .profile-masthead { display: block; }
+  .profile-specialties { margin-top: 10px; padding-bottom: 0; }
+}
